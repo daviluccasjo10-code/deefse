@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comprar - Café Aroma</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Ajuste visual — não mexe no resto do site */
+    .produtos-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      padding: 40px;
+      text-align: center;
+      justify-items: center;
+    }
+
+    .produto {
+      background: #fff;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      width: 220px;
+    }
+
+    .produto:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+    }
+
+    .produto img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .produto h3 {
+      margin-top: 10px;
+      font-size: 1.1em;
+      color: #4b2e05;
+    }
+
+    .produto p {
+      font-weight: bold;
+      color: #333;
+    }
+
+    .btn-comprar {
+      background-color: #22c55e; /* verde */
+      border: none;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 5px;
+      font-weight: 600;
+      transition: background-color 0.2s;
+    }
+
+    .btn-comprar:hover {
+      background-color: #16a34a;
+    }
+
+    .btn-denunciar {
+      display: inline-block;
+      background-color: #ef4444; /* vermelho */
+      color: white;
+      text-decoration: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      margin-top: 5px;
+      font-weight: 600;
+      transition: background-color 0.2s;
+    }
+
+    .btn-denunciar:hover {
+      background-color: #dc2626;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>☕ Nossos Cafés</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="comprar.html">Comprar</a>
+      <a href="denuncia.html">Denunciar</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="historia.html">História</a>
+    </nav>
+  </header>
+
+  <main class="produtos-container">
+    <!-- Todos os 15 cafés -->
+    <div class="produto"><img src="https://comohacercafe.com/wp-content/uploads/2020/03/espresso.jpeg"><h3>Café Expresso</h3><p>R$8,00</p><button class="btn-comprar">Comprar</button><a href="denuncia.html" class="btn-denunciar">🚫 Denunciar</a></div>
+
+    <div class="produto"><img src="https://guiadacozinha.com.br/wp-content/uploads/2020/10/cappuccino-freepik.jpg"><h3>Cappuccino Tradicional</h3><p>R$12,00</p><button class="btn-comprar">Comprar</button><a href="denuncia.html" class="btn-denunciar">🚫 Denunciar</a></div>
+
+    <div class="produto"><img src="https://editorialtelevisa.brightspotcdn.com/dims4/default/5ff3f17/2147483647/strip/true/crop/2121x1194+0+109/resize/1000x563!/quality/90/?url=https%3A%2F%2Fk2-prod-editorial-televisa.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1c%2F84%2F3240ad0c4b6fb790c9418f6dc762%2Flatte-cremoso.jpg"><h3>Latte Cremoso</h3><p>R$10,00</p><button class="btn-comprar">Comprar</button><a href="denuncia.html" class="btn-denunciar">🚫 Denunciar</a></div>
+
+    <div class="produto"><img src="https://fancifuleats.com/wp-content/uploads/2022/09/dark-chocolate-mocha-5-1024x1536.jpg"><h3>Mocha de Chocolate</h3><p>R$14,00</p><button class="btn-comprar">Comprar</button><a href="denuncia.html" class="btn-denunciar">🚫 Denunciar</a></div>
+
+    <div class="produto"><img src="https://dicasdelas.dci.com.br/wp-content/uploads/2021/11/receitas-de-cafe-gelado-1.png"><h3>Café Gelado</h3><p>R$11,00</p><button class="btn-comprar">Comprar</button><a href="denuncia.html" class="btn-denunciar">🚫 Denunciar</a></div>
+
+    <div class="produto"><img src="https://www.coisasdaroca.com/wp-content/uploads/2023/02/Qual-a-origem-do-cafe-com-leite.png"><h3>Café com Leite</h3><p>R$7,00</p><button class="btn-comprar">Comprar</button><a href="denuncia.html" class="btn-denunciar">🚫 Denunciar</a></div>
+
+    <div class="produto"><img src="https://www.tankcoffee.com/wp-content/uploads/2023/07/A_close-up_shot_of_a_classic_Italian_macchiato.png"><h3>Macchiato</h3><p>R$13,00</p><button class="btn-comprar">Comprar</button><a href="denuncia.html" class="btn-denunciar">🚫 Denunciar</a></div>
+
+    <div class="produto"><img src="https://cubes-asia.com/storage/contents/blog/flat-white-la-gi.jpg"><h3>Flat White</h3><p>R$15,00</p><button class="btn-comprar">Comprar</button><a href="denuncia.html" class="btn-denunciar">🚫 Denunciar</a></div>
+
+    <div class="produto"><img src="https://cdn.kiwilimon.com/recetaimagen/36985/46347.jpg"><h3>Café Irlandês</h3><p>R$16,00</p><button class="btn-comprar">Comprar</button><a href="denuncia.html" class="btn-denunciar">🚫 Denunciar</a></div>
+
+    <div class="produto"><img src="https://escolaeducacao.com.br/wp-content/uploads/2022/04/cafe-com-canela-750x430.png"><h3>Café com Canela</h3><p>R$9,00</p><button class="btn-comprar">Comprar</button><a href="denuncia.html" class="btn-denunciar">🚫 Denunciar</a></div>
+
+    <div class="produto"><img src="https://cdn.apartmenttherapy.info/image/upload/f_jpg,q_auto:eco,c_fill,g_auto,w_1500,ar_1:1/k%2FPhoto%2FRecipes%2F2020-07-How-to-make-affogato-at-home%2FKitchn_HowTo_Affogato_0281"><h3>Affogato</h3><p>R$17,00</p><button class="btn-comprar">Comprar</button><a href="denuncia.html" class="btn-denunciar">🚫 Denunciar</a></div>
+
+    <div class="produto"><img src="https://majestycoffee.com/cdn/shop/articles/cafe_Vanilla_800x.jpg?v=1684064891"><h3>Café de Baunilha</h3><p>R$12,00</p><button class="btn-comprar">Comprar</button><a href="denuncia.html" class="btn-denunciar">🚫 Denunciar</a></div>
+
+    <div class="produto"><img src="https://sousvide.luxe/wp-content/uploads/2023/04/cold-refreshing-iced-cold-brew-coffee-2023-04-21-23-00-22-utc-scaled.jpg"><h3>Cold Brew</h3><p>R$10,00</p><button class="btn-comprar">Comprar</button><a href="denuncia.html" class="btn-denunciar">🚫 Denunciar</a></div>
+
+    <div class="produto"><img src="https://th.bing.com/th/id/R.2c7b6d001a4e1152ac418e0368f91394?rik=uOUbpq3t3jEf2w&pid=ImgRaw&r=0"><h3>Mocha Branco</h3><p>R$14,00</p><button class="btn-comprar">Comprar</button><a href="denuncia.html" class="btn-denunciar">🚫 Denunciar</a></div>
+
+    <div class="produto"><img src="https://comohacercafe.com/wp-content/uploads/2025/01/Cafe-frappe.webp"><h3>Frapê de Café</h3><p>R$13,00</p><button class="btn-comprar">Comprar</button><a href="denuncia.html" class="btn-denunciar">🚫 Denunciar</a></div>
+  </main>
+
+  <footer>
+    <p>☕ Café Aroma © 2025 — Feito com amor e cafeína ❤️</p>
+  </footer>
+</body>
+</html>
+
+

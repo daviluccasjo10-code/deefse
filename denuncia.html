@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Denúncia — Casa do Café</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html"><img src="https://cdn-icons-png.flaticon.com/512/924/924514.png" alt="logo"></a>
+    <h1>Casa do Café</h1>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="comprar.html">Comprar</a>
+      <a href="denuncia.html" class="ativo">Denúncia</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="historia.html">História</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>🚨 Denúncia</h2>
+    <p>Use este formulário para nos avisar sobre problemas com pedidos ou atendimento.</p>
+
+    <form style="max-width:600px;margin:20px auto;" onsubmit="event.preventDefault(); alert('Denúncia enviada (simulada). Obrigado!')">
+      <label style="display:block;margin-bottom:8px">Nome (opcional)</label>
+      <input type="text" style="width:100%;padding:10px;border-radius:8px;border:1px solid #ddd;margin-bottom:12px">
+
+      <label style="display:block;margin-bottom:8px">E-mail (opcional)</label>
+      <input type="email" style="width:100%;padding:10px;border-radius:8px;border:1px solid #ddd;margin-bottom:12px">
+
+      <label style="display:block;margin-bottom:8px">Descrição</label>
+      <textarea required style="width:100%;padding:10px;border-radius:8px;border:1px solid #ddd;height:140px"></textarea>
+
+      <div style="text-align:center;margin-top:12px">
+        <button class="denunciar" type="submit">🚨 Enviar Denúncia</button>
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    <p>© <span id="ano2">2025</span> Casa do Café</p>
+  </footer>
+
+  <script>document.getElementById('ano2').textContent = new Date().getFullYear();</script>
+</body>
+</html>
